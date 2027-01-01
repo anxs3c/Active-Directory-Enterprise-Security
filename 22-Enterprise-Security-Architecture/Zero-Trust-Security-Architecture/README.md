@@ -1,0 +1,1 @@
+<img src='./Zero-Trust-Hybrid-Enterprise-Architecture.png'>
